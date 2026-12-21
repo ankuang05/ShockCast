@@ -1,4 +1,4 @@
-# ShockCast: Predicting Polymarket Price Shocks
+# Early Warning for Polymarket Price Shocks
 
 *Andy Kuang · Roy Tai · Brian Chiu*
 
@@ -42,5 +42,5 @@ We scored each model by **average precision**: how well it puts the markets that
 
 ## What's in this repo
 
-- [`ShockCast.ipynb`](ShockCast.ipynb): the full analysis, from downloading the data to the final results. It was built on Deepnote, so file paths start at `/work`. To run it elsewhere, change `root` in the first code cell.
-- [`ShockCast_Slides.pdf`](ShockCast_Slides.pdf): our presentation. Slide template by [Slidesgo](https://slidesgo.com).
+- [`Polymarket_Shock_Early_Warning.ipynb`](Polymarket_Shock_Early_Warning.ipynb): the full analysis, from downloading the data to the final results. It was built on Deepnote, so file paths start at `/work`. To run it elsewhere, change `root` in the first code cell.
+- [`Polymarket_Shock_Early_Warning_Slides.pdf`](Polymarket_Shock_Early_Warning_Slides.pdf): our presentation. Slide template by [Slidesgo](https://slidesgo.com).
